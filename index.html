@@ -20,67 +20,67 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=3f4e768f" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=551b179b" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
 
     <script src="_static/documentation_options.js?v=78d55cf8"></script>
-    <script src="_static/doctools.js?v=9bcbadda"></script>
-    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script src="_static/translations.js?v=f85f4cfb"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'index';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script src="_static/js/custom.js?v=5009898d"></script>
     <link rel="icon" href="_static/accessibility.svg"/>
     <link rel="index" title="Índice" href="genindex.html" />
     <link rel="search" title="Búsqueda" href="search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
-
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="search.html"
       method="get">
@@ -88,7 +88,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search..."
          aria-label="Search..."
          autocomplete="off"
@@ -96,8 +95,8 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
@@ -107,7 +106,47 @@
 </aside>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
     </header>
   
 
@@ -118,8 +157,28 @@
       
         
       
-      <div class="bd-sidebar-primary bd-sidebar hide-on-wide">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
         
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
 
 
       </div>
@@ -215,25 +274,24 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="claro/oscuro" aria-label="claro/oscuro" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Tema">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Tema" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Claro"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Oscuro"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="Sistema"></i>
   </button>
-`);
-</script>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>Sistema</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Claro</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Oscuro</button></li>
+  </ul>
+</div>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -255,9 +313,10 @@ document.write(`
                 <h2> Contenido </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#data-analyst-web-developer">Data Analyst / Web Developer</a><ul class="nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#operations-systems-lead">Operations &amp; Systems Lead</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#experiencia-de-trabajo">Experiencia de trabajo</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#profesional-independiente">Profesional independiente</a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#instituto-tecnologico-y-de-estudios-superiores-de-monterrey">Instituto Tecnológico y de Estudios Superiores de Monterrey</a><ul class="nav section-nav flex-column">
 <li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#lider-de-operaciones">Líder de Operaciones</a></li>
 <li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#lider-de-selectividad">Líder de Selectividad</a></li>
@@ -284,14 +343,14 @@ document.write(`
 <p>Visita la versión digital en <a class="reference external" href="https://d3040.github.io/resume/">d3040.github.io/resume/</a></p>
 </div>
 <aside class="sidebar">
-<p class="title-section">CONTACTO</p>
+<p class="title-section">Contacto</p>
 <ul class="simple">
 <li><p>Puebla, México</p></li>
-<li><p><a class="reference external" href="mailto:daniel&#46;clavijo&#37;&#52;&#48;proton&#46;me">daniel<span>&#46;</span>clavijo<span>&#64;</span>proton<span>&#46;</span>me</a></p></li>
+<li><p><a class="reference external" href="mailto:daniel&#37;&#52;&#48;3040&#46;com">daniel<span>&#64;</span>3040<span>&#46;</span>com</a></p></li>
 <li><p><a class="reference external" href="https://d3040.com/">www.d3040.com</a></p></li>
 <li><p><a class="reference external" href="https://www.linkedin.com/in/d3040/">LinkedIn</a></p></li>
 </ul>
-<p class="title-section">SKILLS</p>
+<p class="title-section">Herramientas</p>
 <p class="subtitle-section">Soft Skills</p>
 <ul class="simple">
 <li><p>Pensamiento crítico</p></li>
@@ -299,12 +358,11 @@ document.write(`
 <li><p>Enfoque a resultados</p></li>
 <li><p>Learner’s mindset</p></li>
 </ul>
-<p class="subtitle-section">Hard Skills</p>
+<p class="subtitle-section">Tech Skills</p>
 <ul class="simple">
-<li><p>HTML, CSS &amp; JS</p></li>
-<li><p>Python</p></li>
-<li><p>Git</p></li>
-<li><p>Sphinx (Python doc. gen.)</p></li>
+<li><p><a class="reference external" href="https://realpython.com/">Python (RP Member)</a></p></li>
+<li><p><a class="reference external" href="https://www.freecodecamp.org/d3040">Web Dev</a></p></li>
+<li><p><a class="reference external" href="https://github.com/d3040">Github</a></p></li>
 </ul>
 <p class="subtitle-section">Idiomas</p>
 <ul class="simple">
@@ -312,7 +370,7 @@ document.write(`
 <li><p>Inglés (C1)</p></li>
 <li><p>Francés (Básico)</p></li>
 </ul>
-<p class="title-section">ESTUDIOS</p>
+<p class="title-section">Estudios</p>
 <div class="line-block">
 <div class="line">Tec de Monterrey (ITESM)</div>
 <div class="line">Maestría en Ciencias con</div>
@@ -327,47 +385,53 @@ document.write(`
 <div class="line">Puebla, México</div>
 <div class="line">2011</div>
 </div>
-<p class="title-section">VOLUNTARIADO</p>
+<p class="title-section">Voluntariado</p>
 <div class="line-block">
 <div class="line">Donador altruista de sangre</div>
-<div class="line">20+ donaciones de sangre</div>
+<div class="line">22+ donaciones de sangre</div>
 </div>
 </aside>
 <section id="daniel-clavijo-plourde">
 <h1>Daniel Clavijo Plourde<a class="headerlink" href="#daniel-clavijo-plourde" title="Link to this heading">#</a></h1>
-<section id="data-analyst-web-developer">
-<h2>Data Analyst / Web Developer<a class="headerlink" href="#data-analyst-web-developer" title="Link to this heading">#</a></h2>
+<section id="operations-systems-lead">
+<h2>Operations &amp; Systems Lead<a class="headerlink" href="#operations-systems-lead" title="Link to this heading">#</a></h2>
+<p class="subtitle-section">Salesforce, data analysis, program operations</p>
 <section id="experiencia-de-trabajo">
 <h3>Experiencia de trabajo<a class="headerlink" href="#experiencia-de-trabajo" title="Link to this heading">#</a></h3>
 <p><hr /></p>
+<section id="profesional-independiente">
+<h4>Profesional independiente<a class="headerlink" href="#profesional-independiente" title="Link to this heading">#</a></h4>
+<p class="date-span">09/2026 - Presente</p>
+<ul class="simple">
+<li><p>Desarrollo de <a class="reference external" href="https://constructourbano.com/">Constructo Urbano</a>, una aplicación web en Python para el análisis urbano a través de la recolección, manejo de residuos domésticos.</p></li>
+<li><p>BlueDot AI Safety (en proceso).</p></li>
+</ul>
+<p><hr /></p>
+</section>
 <section id="instituto-tecnologico-y-de-estudios-superiores-de-monterrey">
 <h4>Instituto Tecnológico y de Estudios Superiores de Monterrey<a class="headerlink" href="#instituto-tecnologico-y-de-estudios-superiores-de-monterrey" title="Link to this heading">#</a></h4>
-<p class="enterprise-description">Universidad #4 de Latinoamérica y #1 de México <a class="reference external" href="https://www.topuniversities.com/latin-america-central-america-rankings">(QS ranking)</a>.</p>
+<p class="subtitle-section">Universidad #4 de Latinoamérica y #1 de México <a class="reference external" href="https://www.topuniversities.com/latin-america-central-america-rankings">(QS ranking)</a>.</p>
 <section id="lider-de-operaciones">
 <h5>Líder de Operaciones<a class="headerlink" href="#lider-de-operaciones" title="Link to this heading">#</a></h5>
-<p class="date-span">05/2025 - Presente</p>
+<p class="date-span">05/2025 - 08/2026</p>
 <ul class="simple">
-<li><p>Data Analysis para la optimización de procesos y toma estratégica de decisiones.</p></li>
-<li><p>Power User de Salesforce (CRM del área Comercial, Becas y Selectividad) para la generación de reportes y dashboards de seguimiento.</p></li>
-<li><p>Coordinación del centro de contacto.</p></li>
+<li><p>Power User de Salesforce (CRM del área Comercial, Becas y Selectividad) para el análisis de datos generando reportes y dashboards de seguimiento para la optimización de tiempos y toma estratégica de decisiones.</p></li>
+<li><p>Coordinación del centro de contacto (4 becarios), y enlace con los centros de contacto nacional y regional para alinear metas a corto plazo con eventos y necesidades del embudo comercial.</p></li>
 </ul>
 </section>
 <section id="lider-de-selectividad">
 <h5>Líder de Selectividad<a class="headerlink" href="#lider-de-selectividad" title="Link to this heading">#</a></h5>
 <p class="date-span">06/2019 - 04/2025</p>
 <ul class="simple">
-<li><p>Responsable de la admisión de candidatos de nuevo ingreso para los niveles de profesional y preparatoria para el Tec de Monterrey Campus Puebla.</p></li>
-<li><p>Coordinación del equipo encargado de la gestión de solicitudes de admisión, profesores para la imparticación de talleres de familiarización y colaboradores certificados para la aplicación de exámenes de admisión.</p></li>
-<li><p>Automatización y generación de reportes del embudo comercial.</p></li>
+<li><p>A cargo de juntas semanales con el equipo directivo del campus, así como la coordinación de un equipo de 3 integrantes para la gestión de solicitudes de admisión, seguimiento de 25 profesores para la impartición de talleres de preparación y, capacitación y certificación de 20 colaboradores administrativos para la aplicación de exámenes de admisión del College Board. (Preparatoria y Profesional Campus Puebla)</p></li>
 </ul>
 </section>
 <section id="analista-de-datos-comerciales">
 <h5>Analista de datos comerciales<a class="headerlink" href="#analista-de-datos-comerciales" title="Link to this heading">#</a></h5>
 <p class="date-span">12/2013 - 06/2019</p>
 <ul class="simple">
-<li><p>Power User Comercial del CRM de Salesforce de la región Centro Sur encargado de la capacitación y uso en 5 campus y 12 sedes del Tec de Monterrey.</p></li>
-<li><p>Creación de reportes y tableros, y supervisor de operación de call-center regional.</p></li>
-<li><p>«Heores of the Year» reconocimiento otorgado en 2019 por el Presidente del Tec de Monterrey Salvador Alva por la labor de incorporación del CRM de Salesforce en el área de atracción.</p></li>
+<li><p>Power User Comercial del CRM de Salesforce de la región Centro Sur encargado de la capacitación y uso <strong>en 5 campus y 12 sedes del Tec de Monterrey</strong>; y coordinación del centro de contacto regional.</p></li>
+<li><p>Reconocimiento <strong>«Heroes of the Year 2019»</strong> por la labor de adopción de Salesforce y automatización de reportes para la atracción.</p></li>
 </ul>
 </section>
 </section>
@@ -383,7 +447,7 @@ document.write(`
 <p class="date-span">03/2012 - 12/2012</p>
 <p><strong>Desempeño Sobresaliente</strong>, CENEVAL EGEL (Electrónica), MX.</p>
 <p class="date-span">9/2011</p>
-<p><strong>Prácticas profesionales</strong>, Laguna Verde, VER, MX.</p>
+<p><strong>Prácticas profesionales</strong>, Planta Nuclear Laguna Verde, VER, MX.</p>
 <p class="date-span">08/2011 - 11/2011</p>
 </section>
 </section>
@@ -443,8 +507,8 @@ Por Daniel Clavijo
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
 
   <footer class="bd-footer">
   </footer>

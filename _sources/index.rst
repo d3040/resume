@@ -40,16 +40,16 @@
 
    .. rst-class:: title-section
       
-      CONTACTO
+      Contacto
 
    * Puebla, México
-   * daniel.clavijo@proton.me
+   * daniel@3040.com
    * `www.d3040.com <https://d3040.com/>`_
    * `LinkedIn <https://www.linkedin.com/in/d3040/>`_
    
    .. rst-class:: title-section
     
-      SKILLS
+      Herramientas
    
    .. rst-class:: subtitle-section
     
@@ -62,12 +62,11 @@
 
    .. rst-class:: subtitle-section
 
-      Hard Skills
+      Tech Skills
    
-   * HTML, CSS & JS
-   * Python
-   * Git
-   * Sphinx (Python doc. gen.)
+   * `Python (RP Member) <https://realpython.com/>`_
+   * `Web Dev <https://www.freecodecamp.org/d3040>`_
+   * `Github <https://github.com/d3040>`_
 
    .. rst-class:: subtitle-section
 
@@ -79,7 +78,7 @@
 
    .. rst-class:: title-section
 
-      ESTUDIOS
+      Estudios
 
    | Tec de Monterrey (ITESM)
    | Maestría en Ciencias con
@@ -95,43 +94,64 @@
 
    .. rst-class:: title-section
 
-      VOLUNTARIADO
+      Voluntariado
 
    | Donador altruista de sangre
-   | 20+ donaciones de sangre
+   | 22+ donaciones de sangre
    
-   .. Última donación: 2025-08-30
+   .. Última donación: 2026-12-08
 
 *******************************************************************************
 Daniel Clavijo Plourde
 *******************************************************************************
 
-Data Analyst / Web Developer
-============================
+Operations & Systems Lead
+=========================
+
+.. rst-class:: subtitle-section
+
+   Salesforce, data analysis, program operations
+
 
 Experiencia de trabajo
 ----------------------
 
 |hr|
 
+Profesional independiente
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. rst-class:: date-span 
+
+   09/2026 - Presente
+
+* Desarrollo de `Constructo Urbano <https://constructourbano.com/>`_, una aplicación web en Python para el análisis urbano a través de la recolección, manejo de residuos domésticos.
+* BlueDot AI Safety (en proceso).
+
+|hr|
+
 Instituto Tecnológico y de Estudios Superiores de Monterrey
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. rst-class:: enterprise-description
+.. rst-class:: subtitle-section
    
    Universidad #4 de Latinoamérica y #1 de México `(QS ranking) <https://www.topuniversities.com/latin-america-central-america-rankings>`_.
+   
+
+.. -
+   .. rst-class:: enterprise-description
+   
+      Universidad #4 de Latinoamérica y #1 de México `(QS ranking) <https://www.topuniversities.com/latin-america-central-america-rankings>`_.
 
 Líder de Operaciones
 """"""""""""""""""""
 
 .. rst-class:: date-span
 
-   05/2025 - Presente
+   05/2025 - 08/2026
 
-* Data Analysis para la optimización de procesos y toma estratégica de decisiones.
-* Power User de Salesforce (CRM del área Comercial, Becas y Selectividad) para la generación de reportes y dashboards de seguimiento.
-* Coordinación del centro de contacto.
-
+* Power User de Salesforce (CRM del área Comercial, Becas y Selectividad) para el análisis de datos generando reportes y dashboards de seguimiento para la optimización de tiempos y toma estratégica de decisiones.
+* Coordinación del centro de contacto (4 becarios), y enlace con los centros de contacto nacional y regional para alinear metas a corto plazo con eventos y necesidades del embudo comercial.
 
 Líder de Selectividad
 """""""""""""""""""""
@@ -140,9 +160,7 @@ Líder de Selectividad
 
    06/2019 - 04/2025
 
-* Responsable de la admisión de candidatos de nuevo ingreso para los niveles de profesional y preparatoria para el Tec de Monterrey Campus Puebla.
-* Coordinación del equipo encargado de la gestión de solicitudes de admisión, profesores para la imparticación de talleres de familiarización y colaboradores certificados para la aplicación de exámenes de admisión. 
-* Automatización y generación de reportes del embudo comercial.
+* A cargo de juntas semanales con el equipo directivo del campus, así como la coordinación de un equipo de 3 integrantes para la gestión de solicitudes de admisión, seguimiento de 25 profesores para la impartición de talleres de preparación y, capacitación y certificación de 20 colaboradores administrativos para la aplicación de exámenes de admisión del College Board. (Preparatoria y Profesional Campus Puebla)
 
 
 Analista de datos comerciales
@@ -152,9 +170,8 @@ Analista de datos comerciales
 
    12/2013 - 06/2019
 
-* Power User Comercial del CRM de Salesforce de la región Centro Sur encargado de la capacitación y uso en 5 campus y 12 sedes del Tec de Monterrey.
-* Creación de reportes y tableros, y supervisor de operación de call-center regional.
-* "Heores of the Year" reconocimiento otorgado en 2019 por el Presidente del Tec de Monterrey Salvador Alva por la labor de incorporación del CRM de Salesforce en el área de atracción.
+* Power User Comercial del CRM de Salesforce de la región Centro Sur encargado de la capacitación y uso **en 5 campus y 12 sedes del Tec de Monterrey**; y coordinación del centro de contacto regional.
+* Reconocimiento **"Heroes of the Year 2019"** por la labor de adopción de Salesforce y automatización de reportes para la atracción.
 
 Experiencia previa
 ------------------
@@ -185,7 +202,7 @@ Experiencia previa
 
    9/2011
 
-**Prácticas profesionales**, Laguna Verde, VER, MX.
+**Prácticas profesionales**, Planta Nuclear Laguna Verde, VER, MX.
 
 .. rst-class:: date-span
 

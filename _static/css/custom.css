@@ -61,7 +61,6 @@ h4 {
 }
 
 h5 {
-    margin: 1.05rem 0 !important;
     font-weight: 600 !important;
 }
 
@@ -80,6 +79,10 @@ footer {
 
 section#daniel-clavijo-plourde ul {
     padding-left: 5% !important;
+}
+
+section > .subtitle-section {
+    margin-bottom: 1rem !important;
 }
 
 .line-block {
@@ -108,19 +111,20 @@ section#daniel-clavijo-plourde ul {
     list-style: none;    
 }
 
-.sidebar > ul {
-    font-size: .8em !important;
-}
-
-.sidebar > .title-section {
+.title-section {
     padding-bottom: 5px !important;
     margin: 0 0 15px 0 !important;
     border-bottom: 1px solid gray !important;
     font-weight: 600 !important;
+    text-transform: uppercase;
 }
 
-.sidebar > .subtitle-section {
+.subtitle-section {
     font-family: 'zilla slab italic' !important;
+}
+
+.sidebar > ul {
+    font-size: .8em !important;
 }
 
 .sidebar p {
@@ -134,12 +138,9 @@ section#daniel-clavijo-plourde ul {
 
 #experiencia-de-trabajo .date-span {
     text-align: right;
-    margin: calc(-1.05rem - 1.4em) 0 1.05rem !important;
+    /*margin: calc(-1.05rem - 1.4em) 0 1.05rem !important;*/
+    margin-top: -1.5em !important;
     font-weight: 600 !important;
-}
-
-#experiencia-de-trabajo > section > section {
-    padding-left: 10px !important;
 }
 
 #experiencia-previa .date-span {
@@ -214,11 +215,20 @@ section#daniel-clavijo-plourde ul {
         font-size: 18px !important;
     }
 
-    h5, .sidebar > .title-section {
+    h5 {
+        font-size: 16px !important;
+    }
+    
+    hr {
+        display: none;
+    }
+
+    .title-section {
+        margin: 0 !important;
         font-size: 16px !important;
     }
 
-    .sidebar > .subtitle-section {
+    .subtitle-section {
         font-size: 15px !important;
     }
 
@@ -231,7 +241,7 @@ section#daniel-clavijo-plourde ul {
     }
 
     section#daniel-clavijo-plourde {
-        width: 70% !important;
+        width: 75% !important;
         padding: 0 2% 0 0 !important;
     }
 
@@ -245,8 +255,11 @@ section#daniel-clavijo-plourde ul {
     }
 
     .sidebar {
-        width: 30% !important;
-        height: calc(100vh - 48px) !important;
+        width: 25% !important;
+    }
+    
+    .sidebar {
+        line-height: 1.2 !important;
     }
 
     .digital-version {
