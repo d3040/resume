@@ -226,6 +226,10 @@ section > .subtitle-section {
     hr {
         display: none;
     }
+    
+   .bd-article {
+        margin-bottom: 0 !important;
+   }
 
     .title-section {
         margin: 0 !important;
