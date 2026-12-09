@@ -103,6 +103,10 @@ section > .subtitle-section {
     max-width: 100% !important;
 }
 
+.bd-article {
+    margin-bottom: 50px;
+}
+
 .center-text {
     text-align: center;
 }
