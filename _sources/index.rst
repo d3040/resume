@@ -125,8 +125,8 @@ Profesional independiente
 
    09/2026 - Presente
 
-* Desarrollo de `Constructo Urbano <https://constructourbano.com/>`_, una aplicación web en Python para el análisis urbano a través de la recolección, manejo de residuos domésticos.
-* BlueDot AI Safety (en proceso).
+* Desarrollo de `Constructo Urbano <https://constructourbano.com/>`_, una **aplicación web en Python** para el **análisis urbano** a través de la recolección, manejo de residuos domésticos.
+* BlueDot **AI Safety** (en proceso).
 
 |hr|
 
@@ -150,8 +150,8 @@ Líder de Operaciones
 
    05/2025 - 08/2026
 
-* Power User de Salesforce (CRM del área Comercial, Becas y Selectividad) para el análisis de datos generando reportes y dashboards de seguimiento para la optimización de tiempos y toma estratégica de decisiones.
-* Coordinación del centro de contacto (4 becarios), y enlace con los centros de contacto nacional y regional para alinear metas a corto plazo con eventos y necesidades del embudo comercial.
+* **Power User de Salesforce** (CRM del área Comercial, Becas y Selectividad) para el análisis de datos generando reportes y dashboards de seguimiento para la optimización de tiempos y **toma estratégica de decisiones**.
+* Coordinación del centro de contacto (4 becarios), y **enlace** con los centros de contacto **nacional y regional** para alinear metas a corto plazo con eventos y necesidades del embudo comercial.
 
 Líder de Selectividad
 """""""""""""""""""""
@@ -160,7 +160,7 @@ Líder de Selectividad
 
    06/2019 - 04/2025
 
-* A cargo de juntas semanales con el equipo directivo del campus, así como la coordinación de un equipo de 3 integrantes para la gestión de solicitudes de admisión, seguimiento de 25 profesores para la impartición de talleres de preparación y, capacitación y certificación de 20 colaboradores administrativos para la aplicación de exámenes de admisión del College Board. (Preparatoria y Profesional Campus Puebla)
+* A cargo de juntas semanales con el **equipo directivo** del campus, así como la coordinación de un equipo de **3 integrantes** para la gestión de solicitudes de admisión, seguimiento de **25 profesores** para la impartición de talleres de preparación y, capacitación y certificación de **20 colaboradores** administrativos para la aplicación de exámenes de admisión del College Board. (Preparatoria y Profesional Campus Puebla)
 
 
 Analista de datos comerciales
@@ -202,7 +202,7 @@ Experiencia previa
 
    9/2011
 
-**Prácticas profesionales**, Planta Nuclear Laguna Verde, VER, MX.
+**Prácticas profesionales**, C.N. Laguna Verde, VER, MX.
 
 .. rst-class:: date-span
 
