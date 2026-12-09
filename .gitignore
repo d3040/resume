@@ -1,3 +1,5 @@
 *~
 build/
 *.pdf
+ref/
+.DS_Store
