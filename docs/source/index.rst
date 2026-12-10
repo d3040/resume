@@ -1,22 +1,15 @@
 .. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-      ┏┓                    
-      ┃┃┏━━━┓┏━━━┓┏┓ ┏┓┏━━━┓ 
-    ┏━┛┃┃┏━┓┃┃┏━┓┃┃┃ ┃┃┃┏━┓┃ Daniel Clavijo
-    ┃┏┓┃┗┛┏┛┃┃┃ ┃┃┃┗━┛┃┃┃ ┃┃ 
-    ┃┗┛┃┏┓┗┓┃┃┗━┛┃┗━━┓┃┃┗━┛┃ 
-    ┗━━┛┃┗━┛┃┗━━━┛   ┃┃┗━━━┛ .com
-        ┗━━━┛        ┗┛
+   Daniel Clavijo
+   daniel@d3040.com
+   -----------------------------------------
+   El formato utilizado para la creación de este CV se hizo a partir de https://sphinx-themes.org/sample-sites/sphinx-book-theme/.
+   https://github.com/d3040/resume.
    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. El formato utilizado para la creación de este CV se hizo a partir de
-   https://sphinx-themes.org/sample-sites/sphinx-book-theme/. Para ver las
-   adecuaciones realizadas visita: https://github.com/d3040/resume.
 
 .. title:: Resume
 
 .. meta::
    :keywords: d3040 Daniel Clavijo Resume CV
-   :keywords lang=en: d3040 Daniel Clavijo Resume CV
    :keywords lang=es: d3040 Daniel Clavijo Resume CV
    :description: Daniel Clavijo Resume
 
