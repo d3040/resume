@@ -1,4 +1,44 @@
 @font-face {
+  font-family: "MozillaText";
+  src: url("../fonts/MozillaText/MozillaText-Variable.woff2")
+    format("woff2-variations");
+  font-weight: 125 950;
+  font-stretch: 75% 125%;
+
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "MozillaHeadline";
+  src: url("../fonts/MozillaHeadline/MozillaHeadline-Variable.woff2")
+    format("woff2-variations");
+  font-weight: 125 950;
+  font-stretch: 75% 125%;
+
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "MozillaTextItalic";
+  src: url("../fonts/MozillaText/MozillaTextItalic-Variable.woff2")
+    format("woff2-variations");
+  font-weight: 125 950;
+  font-stretch: 75% 125%;
+
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "MozillaHeadlineItalic";
+  src: url("../fonts/MozillaHeadline/MozillaHeadlineItalic-Variable.woff2")
+    format("woff2-variations");
+  font-weight: 125 950;
+  font-stretch: 75% 125%;
+
+  font-style: normal;
+}
+
+@font-face {
     font-family: 'zilla slab';
     src: url('../fonts/Zilla_Slab/ZillaSlab-Regular.otf');
 }
@@ -26,7 +66,8 @@
 /* mobile first! & basic styling... */
 
 body {
-    font-family: 'zilla slab' !important;
+    font-family: "MozillaText", 'zilla slab' !important;
+    font-weight: 250;
     max-width: 1100px !important;
     margin: auto !important;
 }
@@ -36,13 +77,13 @@ a {
 }
 
 h1, h2, h3, h4, h5, p {
-    font-family: 'zilla slab' !important;
+    font-family: "MozillaHeadline", 'zilla slab' !important;
     margin: 0 !important;
     padding: 0 !important;
 }
 
 h1 {
-    font-family: 'zilla slab bold' !important;
+    font-family: "MozillaHeadline", 'zilla slab bold' !important;
 }
 
 h2 {
@@ -50,7 +91,7 @@ h2 {
 }
 
 h3 {
-    font-family: 'zilla slab highlight bold' !important;
+    font-family:"MozillaHeadlineItalic", 'zilla slab highlight bold' !important;
     margin-top: 30px !important;
     font-size: 1.25em !important;
     font-weight: 400 !important;
@@ -120,7 +161,7 @@ section#daniel-clavijo ul {
 }
 
 .subtitle-section {
-    font-family: 'zilla slab italic' !important;
+    font-family: "MozillaTextItalic", 'zilla slab italic' !important;
 }
 
 .sidebar > ul {
@@ -132,7 +173,7 @@ section#daniel-clavijo ul {
 }
 
 .enterprise-description {
-    font-family: 'zilla slab light italic';
+    font-family: "MozillaTextItalic", 'zilla slab light italic' !important;
     font-size: 1.25em !important;
 }
 
@@ -180,7 +221,7 @@ section#daniel-clavijo ul {
 
 /* page configuration */
 @page {
-    margin: 0.5in 0.25in;
+    margin: 0.3in 0.25in;
 }
 
 /* printing options */
