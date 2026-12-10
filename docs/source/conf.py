@@ -56,19 +56,12 @@ exclude_patterns = []
 html_theme = 'sphinx_book_theme'
 html_theme_options = {
     # empty list should prevent from rendering right sidebar
-    "icon_links": [
-        {
-            "name": "EN-US",
-            "url": "https://www.d3040.com/",
-            "icon": "fab fa-linkedin",
-            "type": "fontawesome",
-        },
-    ],
     "navbar_persistent": [],   # removes the search field from the navbar
     "secondary_sidebar_items": [],
     "repository_url": "https://github.com/d3040/resume",
     "use_repository_button": True,
     "use_fullscreen_button": False,
+    #"article_header_end": ["my-header-icon.html","es-MX.html"],
     #"extra_navbar": "<p>test</p>"
     "announcement": "Para una mejor experiencia, considera revisar este résumé en dispositivos con una pantalla mayor a 796px de ancho."
 }
