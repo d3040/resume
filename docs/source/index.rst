@@ -12,7 +12,7 @@
    https://sphinx-themes.org/sample-sites/sphinx-book-theme/. Para ver las
    adecuaciones realizadas visita: https://github.com/d3040/resume.
 
-   .. title:: Resume
+.. title:: Resume
 
 .. meta::
    :keywords: d3040 Daniel Clavijo Resume CV

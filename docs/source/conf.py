@@ -56,6 +56,7 @@ exclude_patterns = []
 html_theme = 'sphinx_book_theme'
 html_theme_options = {
     # empty list should prevent from rendering right sidebar
+    "navbar_persistent": [],   # removes the search field from the navbar
     "secondary_sidebar_items": [],
     "repository_url": "https://github.com/d3040/resume",
     "use_repository_button": True,
@@ -67,7 +68,7 @@ html_theme_options = {
 html_sidebars =  {
     "**": [], # to disable left  sidebar
 }
-html_title = author
+html_title = f"{author} ({today})"
 html_favicon = "img/accessibility.svg"
 
 # Add any paths that contain custom static files (such as style sheets) here,
