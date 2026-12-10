@@ -81,9 +81,9 @@ section#daniel-clavijo ul {
     padding-left: 5% !important;
 }
 
-section > .subtitle-section {
+/*section > .subtitle-section {
     margin-bottom: 1rem !important;
-}
+}*/
 
 .line-block {
     padding: 0 !important;
@@ -140,17 +140,14 @@ section > .subtitle-section {
     font-size: 1.25em !important;
 }
 
-#experiencia-de-trabajo .date-span {
+.date-span {
     text-align: right;
-    /*margin: calc(-1.05rem - 1.4em) 0 1.05rem !important;*/
     margin-top: -1.5em !important;
     font-weight: 600 !important;
 }
 
-#experiencia-previa .date-span {
-    text-align: right;
-    margin-top: -1.5em !important;
-    font-weight: 600 !important;
+.es-mx, .en-us {
+    font-size: .8em !important;
 }
 
 /* 1st threshold */
@@ -173,7 +170,6 @@ section > .subtitle-section {
     }
 
     .sidebar {
-        /*max-width: 250px ! important;*/
         width: 25% !important;
         height: 100% !important;
         margin: 0 !important;
