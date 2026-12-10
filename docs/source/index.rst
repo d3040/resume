@@ -12,7 +12,7 @@
    https://sphinx-themes.org/sample-sites/sphinx-book-theme/. Para ver las
    adecuaciones realizadas visita: https://github.com/d3040/resume.
 
-.. title:: Resume
+   .. title:: Resume
 
 .. meta::
    :keywords: d3040 Daniel Clavijo Resume CV
@@ -102,7 +102,7 @@
    .. Última donación: 2026-12-08
 
 *******************************************************************************
-Daniel Clavijo Plourde
+Daniel Clavijo
 *******************************************************************************
 
 Operations & Systems Lead
@@ -125,8 +125,8 @@ Profesional independiente
 
    09/2026 - Presente
 
-* Desarrollo de `Constructo Urbano <https://constructourbano.com/>`_, una **aplicación web en Python** para el **análisis urbano** a través de la recolección, manejo de residuos domésticos.
-* BlueDot **AI Safety** (en proceso).
+* Desarrollo de `Constructo Urbano <https://constructourbano.com/>`_; una aplicación web para el estudio de espacios urbanos a través del manejo y recolección de residuos domésticos.
+* En transición a **AI Safety**: `BlueDot <https://bluedot.org/>`_ -Fundamentals course (en proceso).
 
 |hr|
 
@@ -160,7 +160,8 @@ Líder de Selectividad
 
    06/2019 - 04/2025
 
-* A cargo de juntas semanales con el **equipo directivo** del campus, así como la coordinación de un equipo de **3 integrantes** para la gestión de solicitudes de admisión, seguimiento de **25 profesores** para la impartición de talleres de preparación y, capacitación y certificación de **20 colaboradores** administrativos para la aplicación de exámenes de admisión del College Board. (Preparatoria y Profesional Campus Puebla)
+* Coordinación de juntas semanales con el **equipo directivo** del campus para la admisión de nuevos candidatos.
+* Líder de un equipo de **3 integrantes** para la gestión de solicitudes de admisión, seguimiento de **25 profesores** para la impartición de talleres de preparación y, capacitación y certificación de **20 colaboradores** administrativos para la aplicación de exámenes de admisión del College Board.
 
 
 Analista de datos comerciales

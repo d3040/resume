@@ -17,14 +17,14 @@
 import datetime
 
 td = datetime.date.today()
-today_date = td.strftime('%Y%m%d')
-today_year = td.strftime('%Y')
+today = td.strftime('%Y%m%d')
+year = td.strftime('%Y')
 
 # -- Project information -----------------------------------------------------
 
 project = 'Resume'
 author = 'Daniel Clavijo'
-#copyright = today_year
+copyright = year
 
 # -- General configuration ---------------------------------------------------
 
@@ -76,3 +76,4 @@ html_favicon = "img/accessibility.svg"
 html_static_path = ['_static']
 html_css_files = ['css/custom.css']
 html_js_files = ['js/custom.js']
+
