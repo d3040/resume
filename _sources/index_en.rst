@@ -49,7 +49,7 @@
       Soft Skills
 
    * Critical Thinking
-   * Effective Comunication
+   * Effective Communication
    * Results-driven
    * Learner's mindset
 
@@ -139,7 +139,7 @@ Operations Lead
    05/2025 - 08/2026
 
 * **Salesforce Power User** (CRM for the Marketing, Scholarships, and Admissions departments), generating reports and follow-up dashboards to streamline turnaround times and support **strategic decision-making**.
-* Contact Center leader (4 interns) and served as the **liason** with the National and Regional contact centers to align short-term goals with events and comertial funnel needs.
+* Contact Center leader (4 interns) and served as the **liaison** with the National and Regional contact centers to align short-term goals with events and commertial funnel needs.
 
 Admissions Program Lead
 """""""""""""""""""""""
@@ -148,7 +148,7 @@ Admissions Program Lead
 
    06/2019 - 04/2025
 
-* Ran weeekly meetings with the campus **leadership head team** on admitting new candidates.
+* Ran weekly meetings with the campus **leadership head team** on admitting new candidates.
 * Led a **3-person team** managing admissions applications, coordinated with **25 instructors** delivering prep workshops, and trained and certified over **20 admin staff** for College Board admission exams applications.
 
 Commercial Data Analyst
@@ -158,7 +158,7 @@ Commercial Data Analyst
 
    12/2013 - 06/2019
 
-* Salesforce Power User for the South-Central region's Commercial CRM, responsible for training and adoption **across 5 campuses and 12 sedes of Tecnológico de Monterrey**; coordinated the regional contact center.
+* Salesforce Power User for the South-Central region's Commercial CRM, responsible for training and adoption **across 5 campuses and 12 sites of Tecnológico de Monterrey**; coordinated the regional contact center.
 * Received the **"Heroes of the Year 2019"** award for driving Salesforce adoption and report automation.
 
 Prior Experience
