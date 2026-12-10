@@ -81,10 +81,6 @@ section#daniel-clavijo ul {
     padding-left: 5% !important;
 }
 
-/*section > .subtitle-section {
-    margin-bottom: 1rem !important;
-}*/
-
 .line-block {
     padding: 0 !important;
     font-size: .9em !important;
@@ -203,6 +199,10 @@ section#daniel-clavijo ul {
     | not be included in the printed result.
     |
     */
+    .no-print {
+        display: none;
+    }
+
     h1 {
         display: block !important;
         font-size: 32px !important;
