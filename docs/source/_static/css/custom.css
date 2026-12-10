@@ -200,7 +200,7 @@ section#daniel-clavijo ul {
     |
     */
     .no-print {
-        display: none;
+        display: none !important;
     }
 
     h1 {
