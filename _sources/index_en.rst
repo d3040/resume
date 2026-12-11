@@ -74,12 +74,12 @@
       Education
 
    | Tec de Monterrey (ITESM)
-   | M.S in Intelligent Systems
+   | M.S. in Intelligent Systems
    | Puebla, Mexico
    | 2019
 
    | Tec de Monterrey (ITESM)
-   | B.S. in Electrical Engineering
+   | B.S. in Electronic Engineering
    | Puebla, Mexico
    | 2011
 
@@ -139,7 +139,7 @@ Operations Lead
    05/2025 - 08/2026
 
 * **Salesforce Power User** (CRM for the Marketing, Scholarships, and Admissions departments), generating reports and follow-up dashboards to streamline turnaround times and support **strategic decision-making**.
-* Contact Center leader (4 interns) and served as the **liaison** with the National and Regional contact centers to align short-term goals with events and commertial funnel needs.
+* Contact Center leader (4 interns) and served as the **liaison** with the National and Regional contact centers to align short-term goals with events and commercial funnel needs.
 
 Admissions Program Lead
 """""""""""""""""""""""
