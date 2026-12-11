@@ -121,7 +121,7 @@ Profesional independiente
 
    09/2026 - Presente
 
-* Desarrollo de `Constructo Urbano <https://constructourbano.com/>`_; una aplicación web para el estudio de espacios urbanos a través del manejo y recolección de residuos domésticos.
+* Desarrollo de `Constructo Urbano <https://constructourbano.com/>`_; una aplicación web para el manejo de residuos domésticos.
 * En transición a **AI Safety**: `BlueDot <https://bluedot.org/>`_ -Fundamentals course (en proceso).
 
 |hr|
