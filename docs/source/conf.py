@@ -61,9 +61,10 @@ html_theme_options = {
     "repository_url": "https://github.com/d3040/resume",
     "use_repository_button": True,
     "use_fullscreen_button": False,
+    #"navbar_end": ["navbar-icon-links.html", "search-field.html"],
     #"article_header_end": ["my-header-icon.html","es-MX.html"],
     #"extra_navbar": "<p>test</p>"
-    "announcement": "Para una mejor experiencia, considera revisar este résumé en dispositivos con una pantalla mayor a 796px de ancho."
+    #"announcement": "Para una mejor experiencia, considera revisar este résumé en dispositivos con una pantalla mayor a 796px de ancho."
 }
 
 html_sidebars =  {
