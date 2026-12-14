@@ -219,7 +219,7 @@ section#daniel-clavijo ul {
     }
 
     section#daniel-clavijo {
-        max-width: 70% !important;
+        max-width: 75% !important;
     }
 
     .sidebar {
@@ -239,7 +239,7 @@ section#daniel-clavijo ul {
 
 /* page configuration */
 @page {
-    margin: 0.3in 0.2in;
+    margin: 0.5in 0.1in;
 }
 
 /* printing options */
@@ -308,6 +308,10 @@ section#daniel-clavijo ul {
         gap: 0 !important;
     }
     
+    section#daniel-clavijo {
+        max-width: 70% !important;
+    }
+
     /* title container */
     #jb-print-docs-body {
         display: none !important;
