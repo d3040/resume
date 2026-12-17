@@ -193,6 +193,10 @@ section#daniel-clavijo ul {
     font-size: 1.1em !important;
 }
 
+.sidebar .line-block a {
+    font-size: .8rem !important;
+}
+
 .enterprise-description {
     font-family: "MozillaTextItalic", 'zilla slab light italic' !important;
     font-size: 1.25em !important;

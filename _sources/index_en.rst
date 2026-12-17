@@ -86,9 +86,10 @@
    .. rst-class:: title-section
 
       Volunteer Work
-
-   | Blood Donor
+   | Blood Donor 
    | 22+ blood donations
+   | `Donadores Altruistas de Puebla  <https://www.donadoresaltruistas.org/>`_
+
    
    .. Last donation: 2026-12-08
 
