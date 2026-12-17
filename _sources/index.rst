@@ -6,7 +6,7 @@
    https://github.com/d3040/resume.
    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. title:: Resume
+.. title:: Resume ES
 
 .. meta::
    :keywords: d3040 Daniel Clavijo Resume CV
