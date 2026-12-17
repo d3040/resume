@@ -57,7 +57,7 @@
 
       Tech Skills
    
-   * `Python (RP Member) <https://realpython.com/>`_
+   * `Python (miembro RP) <https://realpython.com/>`_
    * `Web Dev <https://www.freecodecamp.org/d3040>`_
    * `Github <https://github.com/d3040>`_
 
@@ -89,8 +89,10 @@
 
       Voluntariado
 
-   | Donador altruista de sangre
+   | Donador de sangre
    | 22+ donaciones de sangre
+   | `Donadores Altruistas de Puebla  <https://www.donadoresaltruistas.org/>`_
+
    
    .. Última donación: 2026-12-08
 
