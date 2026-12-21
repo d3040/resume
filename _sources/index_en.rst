@@ -36,7 +36,7 @@
       Contact
 
    * Puebla, Mexico
-   * daniel@3040.com
+   * daniel@d3040.com
    * `www.d3040.com <https://d3040.com/>`_
    * `LinkedIn <https://www.linkedin.com/in/d3040/>`_
    
@@ -86,11 +86,11 @@
    .. rst-class:: title-section
 
       Volunteer Work
+
    | Blood Donor 
    | 22+ blood donations
    | `Donadores Altruistas de Puebla  <https://www.donadoresaltruistas.org/>`_
 
-   
    .. Last donation: 2026-12-08
 
 *******************************************************************************
